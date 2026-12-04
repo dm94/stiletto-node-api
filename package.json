@@ -53,6 +53,6 @@
     "esbuild": "^0.21.4",
     "pino-pretty": "^13.0.0",
     "typescript": "^5.4.5",
-    "vitest": "^2.1.8"
+    "vitest": "^3.0.8"
   }
 }
