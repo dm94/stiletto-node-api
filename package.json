@@ -1,8 +1,9 @@
 {
   "name": "stiletto-node-api",
-  "version": "3.7.0",
+  "version": "3.7.1",
   "description": "API for [Stiletto Web](https://github.com/dm94/stiletto-web)",
   "type": "module",
+  "packageManager": "pnpm@10.18.3",
   "scripts": {
     "lint": "biome lint --write ./src",
     "format": "biome format --write ./src",
@@ -16,7 +17,7 @@
     "test:watch": "vitest -w"
   },
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=22.0.0"
   },
   "keywords": [
     "nodejs",

@@ -1,0 +1,13 @@
+node_modules
+build
+.git
+.github
+.vscode
+.freebuff
+tests
+coverage
+*.log
+deployment-*.txt
+.env
+.env.*
+!.env.example
